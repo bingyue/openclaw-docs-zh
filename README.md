@@ -12,7 +12,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 ![Use Cases](https://img.shields.io/badge/usecases-29-blue?style=flat-square)
-![Last Update](https://img.shields.io/github/last-commit/hesamsheikh/awesome-openclaw-usecases?label=Last%20Update&style=flat-square)
+![Last Update](https://img.shields.io/github/last-commit/bingyue/openclaw-usecases-zh?label=Last%20Update&style=flat-square)
 </div>
 
 # OpenClaw 真实场景使用案例
